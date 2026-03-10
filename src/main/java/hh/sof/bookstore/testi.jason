@@ -1,0 +1,25 @@
+
+{
+ "title": "C++",
+ "author": "Jessica",
+ "puplicationYear": 2020,
+ "isbn": 1234567,
+ "price": 21.90,
+ "category": "romance"}
+
+{
+ "title": "C#",
+ "author": "Andreas",
+ "puplicationYear": 2021,
+ "isbn": 345679,
+ "price": 28.90,
+ "category": "romance"}
+
+{
+ "title": "C",
+ "author": "Steven",
+ "puplicationYear": 2019,
+ "isbn": 98765,
+ "price": 20.90,
+ "category": "romance"}
+    
